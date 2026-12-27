@@ -72,8 +72,8 @@ print(
 )  # Wirft -1 aus wenn es nicth vorhanden ist. Und die richtige Position wenn eins enthalten ist.
 
 print(
-    "p" in "Chris"
-)  # Sicht nach einem Buichgstaben oder Wort welches drinne ist (true/False)
+    "c" in "Chris"
+)  # Sicht nach einem Buchstabenn oder Wort welches drinne ist (true/False)
 
 
 r"""
