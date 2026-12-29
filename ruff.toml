@@ -1,0 +1,6 @@
+# Übungsprojekt: Regeln abschalten, die nur Stil-Tipps geben
+[lint]
+ignore = [
+    "PLR0133", # Vergleich von zwei Konstanten, z. B. 2 < 3
+    "SIM",     # alle "Das geht auch einfacher"-Tipps
+]
